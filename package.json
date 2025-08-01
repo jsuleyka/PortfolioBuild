@@ -1,5 +1,5 @@
 {
-  "name": "xaviro",
+  "name": "jsuleyka",
   "version": "2.0.0",
   "description": "My Portfolio",
   "main": "server.js",
@@ -15,7 +15,7 @@
     "node",
     "mongodb"
   ],
-  "author": "Xavier Reyes Ochoa",
+  "author": "Suleyka Juarez",
   "license": "MIT",
   "devDependencies": {
     "browser-sync": "^2.26.13",
